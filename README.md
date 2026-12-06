@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/rak123456805/LeetCode_Practice/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rak123456805/LeetCode_Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/rak123456805/LeetCode_Practice/tree/master/0031-next-permutation) |
+| [0035-search-insert-position](https://github.com/rak123456805/LeetCode_Practice/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/rak123456805/LeetCode_Practice/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/rak123456805/LeetCode_Practice/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/rak123456805/LeetCode_Practice/tree/master/0048-rotate-image) |
@@ -521,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/rak123456805/LeetCode_Practice/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/rak123456805/LeetCode_Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/rak123456805/LeetCode_Practice/tree/master/0268-missing-number) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/rak123456805/LeetCode_Practice/tree/master/0718-maximum-length-of-repeated-subarray) |
