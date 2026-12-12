@@ -12,12 +12,7 @@ public:
             ans[i] = nums[i];
         }
         if (nums.size() == 3) {
-            if (res == 0) {
-                return ans[1] * ans[2] * 100000;
-            } else {
-                res /= ans[0];
-                return res * 100000;
-            }
+            return ans[1] * ans[2] * 100000;
         }
         long long ma = res;
         vector<long long> val = ans;
