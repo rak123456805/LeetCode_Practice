@@ -654,6 +654,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/rak123456805/LeetCode_Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/rak123456805/LeetCode_Practice/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/rak123456805/LeetCode_Practice/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/rak123456805/LeetCode_Practice/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/rak123456805/LeetCode_Practice/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rak123456805/LeetCode_Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rak123456805/LeetCode_Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1238,4 +1239,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rak123456805/LeetCode_Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rak123456805/LeetCode_Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
